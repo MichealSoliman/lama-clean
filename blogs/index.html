@@ -8,7 +8,7 @@
   <title>مدونة لمعة كلين | أفضل نصائح التنظيف والتعقيم في السعودية</title>
 
   <meta name="description"
-    content="مدونة لمعة كلين تقدم أفضل المقالات والنصائح الاحترافية في تنظيف المنازل والتعقيم والعناية بالأثاث في جدة وجدة ومكة وجميع مدن السعودية بخبرة فريق متخصص." />
+    content="مدونة لمعة كلين تقدم أفضل المقالات والنصائح الاحترافية في تنظيف المنازل والتعقيم والعناية بالأثاث في جدة ومكة وجميع مدن السعودية بخبرة فريق متخصص." />
 
   <!-- عدلت: إضافة إعدادات عرض كاملة لجوجل (صور كبيرة ) -->
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -388,10 +388,6 @@
             data-category="products">
             منتجات التنظيف
           </button>
-          <button class="category-btn px-6 py-3 bg-white rounded-full shadow hover:shadow-md transition"
-            data-category="seasonal">
-            نصائح موسمية
-          </button>
         </div>
       </div>
 
@@ -451,13 +447,11 @@
         <div class="flex justify-between items-center mb-8">
           <h2 class="text-2xl font-bold text-gray-800">📚 جميع المقالات</h2>
           <div class="flex items-center">
-            <span class="article-count">عرض 1-12 من 52 مقال</span>
-            <select
+            <span class="article-count" id="article-count">عرض 12 مقال</span>
+            <select id="sort-select"
               class="px-4 py-2 bg-white border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2867ed]">
-              <option>الأحدث أولاً</option>
-              <option>الأقدم أولاً</option>
-              <option>الأكثر قراءة</option>
-              <option>الأعلى تقييماً</option>
+              <option value="newest">الأحدث أولاً</option>
+              <option value="oldest">الأقدم أولاً</option>
             </select>
           </div>
         </div>
@@ -592,13 +586,13 @@
           </div>
 
           <!-- المقال 1 -->
-          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="disinfection">
             <div class="relative">
               <img
-                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                alt="تنظيف المنازل في جدة" class="w-full h-48 object-cover" />
+                src="/asstes/img/tank-and-pool-cleaning-and-disinfection.webp"
+                alt="دليل العناية بمياه الخزانات والمسابح" class="w-full h-48 object-cover" />
               <span class="category-badge bg-blue-500 text-white px-3 py-1 rounded-full text-sm">
-                تنظيف المنازل
+                تعقيم الخزانات والمسابح
               </span>
             </div>
             <div class="p-6">
@@ -610,12 +604,12 @@
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                الدليل الشامل لتنظيف وتعقيم المنازل في جدة
+                دليل العناية بمياه الخزانات والمسابح | كيف تضمن مياهًا صحية لأسرتك؟
               </h3>
 
               <p class="text-gray-600 mb-4">
-                كل ما تحتاج معرفته للحفاظ على منزل نظيف وصحي في مدينة جدة مع
-                أفضل الممارسات والنصائح الاحترافية.
+                تعرف على أهمية تنظيف وتعقيم الخزانات والمسابح، واكتشف المخاطر
+                الصحية للمياه الملوثة وطرق الوقاية منها لضمان مياه نقية في منزلك.
               </p>
 
               <div class="flex items-center justify-between mt-6">
@@ -633,11 +627,11 @@
             </div>
           </div>
           <!-- المقال 2 -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="disinfection">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="furniture">
             <div class="relative">
-              <img src="/asstes/img/mattress.webp" alt="تقنيات التعقيم الحديثة" class="w-full h-48 object-cover" />
+              <img src="/asstes/img/mattress.webp" alt="تنظيف كنب وسجاد في جدة" class="w-full h-48 object-cover" />
               <span class="category-badge bg-green-500 text-white px-3 py-1 rounded-full text-sm">
-                تقنيات التعقيم
+                تنظيف الكنب والسجاد
               </span>
             </div>
             <div class="p-6">
@@ -649,12 +643,12 @@
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                تنظيف كنب وسجاد بعناية تحافظ على جمال بيتك
+                دليل طرق تنظيف الكنب والسجاد وإزالة البقع الصعبة بأمان
               </h3>
 
               <p class="text-gray-600 mb-4">
-                خدمات متخصصة في تنظيف الكنب والسجاد بأساليب احترافية تهدف إلى
-                استعادة النظافة والمظهر الأنيق للمفروشات
+                دليل عملي للتعامل مع بقع الكنب والسجاد حسب نوع القماش (المخمل،
+                القطن، الجلد) مع الحفاظ على الألوان والأنسجة دون تلف
               </p>
 
               <div class="flex items-center justify-between mt-6">
@@ -669,7 +663,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- المقال 3 -->
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="furniture">
             <div class="relative">
@@ -770,12 +764,12 @@
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                أخطاء شائعة في تنظيف المنازل والشقق والفل في جدة (وكيف
+                أخطاء شائعة في تنظيف المنازل والشقق والفلل في جدة (وكيف
                 تتجنبها)
               </h3>
 
               <p class="text-gray-600 mb-4">
-                يقع الكثير من السكان في جدة في أخطاء أثناء تنظيف المنازل والفل
+                يقع الكثير من السكان في جدة في أخطاء أثناء تنظيف المنازل والفلل
                 تؤدي إلى تلف الأسطح والأثاث وانتشار الجراثيم دون قصد. في هذا
                 المقال نستعرض أبرز الأخطاء الشائعة في التنظيف المنزلي ونقدم
                 نصائح عملية لتجنبها والحفاظ على منزل صحي ونظيف بأمان.
@@ -795,7 +789,7 @@
             </div>
           </div>
           <!-- المقال 6 -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="products">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="products">
             <div class="relative">
               <img src="/asstes/img/best-safe-cleaning.webp" alt="منتجات التنظيف" class="w-full h-48 object-cover" />
               <span class="category-badge bg-teal-500 text-white px-3 py-1 rounded-full text-sm">
@@ -832,7 +826,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- المقال 7 -->
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
@@ -947,12 +941,12 @@
             </div>
           </div>
           <!-- المقال 10 -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="furniture">
             <div class="relative">
-              <img src="/asstes/img/curtain-washing-and-disinfection.webp" alt="مواد تنظيف وتعقيم المنازل والشركات"
+              <img src="/asstes/img/curtain-washing-and-disinfection.webp" alt="غسيل وتعقيم الستائر في جدة"
                 class="w-full h-48 object-cover" />
               <span class="category-badge bg-blue-600 text-white px-3 py-1 rounded-full text-sm">
-                إرشادات وتنظيف
+                غسيل الستائر
               </span>
             </div>
             <div class="p-6">
@@ -964,12 +958,12 @@
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                أفضل شركة لغسيل وتعقيم جميع أنواع الستائر باحترافية
+                دليل غسيل وتعقيم الستائر في المنزل بدون فك والحفاظ على الأقمشة
               </h3>
 
               <p class="text-gray-600 mb-4">
-                يبحث الكثير من العملاء عن أفضل شركة تنظيف ستائر بجدة تقدم
-                خدمات احترافية تضمن تنظيف الستائر بعمق دون التأثير على خامتها.
+                تعرف على الطرق الصحيحة لغسيل وتعقيم الستائر الحساسة والثقيلة
+                في مكانها بدون فك، وكيفية التخلص من الغبار والروائح دون بهتان الألوان.
               </p>
 
               <div class="flex items-center justify-between mt-6">
@@ -982,7 +976,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
               <img src="/asstes/img/odor-and-stain-removal.webp" alt="مواد تنظيف وتعقيم المنازل والشركات"
@@ -1089,18 +1083,18 @@
               </div>
             </div>
           </div> -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
               <img src="/asstes/img/best-pre-move-home-cleaning-company.webp"
                 alt="أفضل شركة لتنظيف المنازل قبل الانتقال في جدة" class="w-full h-48 object-cover" />
               <span class="category-badge bg-blue-600 text-white px-3 py-1 rounded-full text-sm">
-                إرشادات وتنظيف
+                تنظيف قبل الانتقال
               </span>
             </div>
             <div class="p-6">
               <div class="flex items-center justify-between mb-4">
                 <span class="text-gray-500 text-sm">
-                  <i class="far fa-clock ml-1"></i> 2 دقائق
+                  <i class="far fa-clock ml-1"></i> 5 دقائق
                 </span>
                 <span class="text-gray-500 text-sm"> 1,356 قراءة </span>
               </div>
@@ -1125,7 +1119,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
               <img src="/asstes/img/apartment-cleaning-company.webp" alt="أفضل شركة لتنظيف الشقق في جدة"
@@ -1196,29 +1190,29 @@
               </div>
             </div>
           </div> -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
               <img src="/asstes/img/palaces-and-villas-cleaning.webp" alt="شركة تنظيف القصور والفلل باحترافية في جدة"
                 class="w-full h-48 object-cover" />
               <span class="category-badge bg-blue-600 text-white px-3 py-1 rounded-full text-sm">
-                خدمات تنظيف القصور والفلل
+                تنظيف القصور والفلل
               </span>
             </div>
             <div class="p-6">
               <div class="flex items-center justify-between mb-4">
                 <span class="text-gray-500 text-sm">
-                  <i class="far fa-clock ml-1"></i> 21 دقائق
+                  <i class="far fa-clock ml-1"></i> 10 دقائق
                 </span>
                 <span class="text-gray-500 text-sm"> 533 قراءة </span>
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                تنظيف القصور والفلل باحترافية في جدة
+                دليل العناية وتنظيف القصور والفلل في جدة: الخطوات والأجهزة المناسبة
               </h3>
 
               <p class="text-gray-600 mb-4">
-                تقدم شركة لمعة كلين خدمات تنظيف القصور والفلل في جدة باحترافية
-                عالية تضمن تنظيف القصور والفلل بعمق دون التأثير على خامتها.
+                خطوات شاملة للعناية بالقصور والفلل في جدة تشمل جلي الرخام،
+                تنظيف الواجهات، وتعقيم المساحات الواسعة دون التأثير على الخامات.
               </p>
 
               <div class="flex items-center justify-between mt-6">
@@ -1230,7 +1224,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="cleaning">
             <div class="relative">
               <img src="/asstes/img/tank-and-pool-cleaning-and-disinfection.webp" alt="تنظيف وعزل خزانات ومسابح بجدة"
@@ -1309,9 +1303,9 @@
               </div>
             </div>
           </div> -->
-          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="offices">
+          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="furniture">
             <div class="relative">
-              <img src="/asstes/img/arabic-majlis-cleaning-company.webp" alt="تنظيف المكاتب والشركات في جدة"
+              <img src="/asstes/img/arabic-majlis-cleaning-company.webp" alt="تنظيف المجالس والكنب والموكيت في جدة"
                 class="w-full h-48 object-cover" />
               <span class="category-badge bg-blue-600 text-white px-3 py-1 rounded-full text-sm">
                 خدمات تنظيف مجالس
@@ -1320,19 +1314,18 @@
             <div class="p-6">
               <div class="flex items-center justify-between mb-4">
                 <span class="text-gray-500 text-sm">
-                  <i class="far fa-clock ml-1"></i> 11 دقائق
+                  <i class="far fa-clock ml-1"></i> 11 دقيقة
                 </span>
                 <span class="text-gray-500 text-sm"> أحدث المقالات </span>
               </div>
 
               <h3 class="text-xl font-bold mb-3 text-gray-800">
-                أفضل شركة تنظيف مجالس وكنب وموكيت وسجاد في جدة - شركة لمعة
-                كلين
+                دليل تنظيف المجالس العربية وإزالة البقع دون إتلاف الأقمشة
               </h3>
 
               <p class="text-gray-600 mb-4 text-sm">
-                نقدم خدمات تنظيف المجالس والكنب والموكيت والسجاد في جدة بأحدث
-                التقنيات وبأسعار مناسبة.
+                تعرف على أساليب إزالة بقع القهوة والزيوت من المجالس العربية
+                والكلاسيكية والحفاظ على ألوان الأقمشة ورونقها بأحدث الطرق الآمنة.
               </p>
 
               <div class="flex items-center justify-between mt-6">
@@ -1348,7 +1341,7 @@
                 </a>
               </div>
             </div>
-          </div> -->
+          </div>
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="offices">
             <div class="relative">
               <img src="/asstes/img/tank-cleaning-and-disinfection.webp" alt="تنظيف المكاتب والشركات في جدة"
@@ -1627,7 +1620,7 @@
               </div>
             </div>
           </div> -->
-          <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="offices">
+          <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="offices">
             <div class="relative">
               <img src="/asstes/img/post-renovation-home-cleaning.webp"
                 alt="شركة تنظيف منازل بعد التشطيب في جدة - الدليل الشامل | لمعة كلين"
@@ -1668,7 +1661,7 @@
                 </a>
               </div>
             </div>
-          </div>
+          </div> -->
           <!-- <div class="blog-card bg-white rounded-2xl shadow-lg overflow-hidden" data-category="offices">
             <div class="relative">
               <img src="/asstes/img/company-and-institution-cleaning.webp"
@@ -2183,31 +2176,8 @@
       </div>
 
       <!-- الترقيم -->
-      <div class="flex justify-center mb-12">
-        <div class="flex flex-wrap justify-center gap-2">
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            السابق
-          </button>
-          <button class="page-item active px-4 py-2 bg-[#2867ed] text-white border border-[#2867ed] rounded-lg">
-            1
-          </button>
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            2
-          </button>
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            3
-          </button>
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            4
-          </button>
-          <span class="px-4 py-2">...</span>
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            5
-          </button>
-          <button class="page-item px-4 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-50">
-            التالي
-          </button>
-        </div>
+      <div id="empty-articles-state" class="hidden text-center py-12 bg-white rounded-2xl shadow-sm mb-12">
+        <p class="text-gray-600 text-lg font-medium">لا توجد مقالات مطابقة لبحثك أو الفئة المختارة حالياً.</p>
       </div>
 
       <!-- قسم الاشتراك -->
@@ -2300,19 +2270,19 @@
           </h4>
           <ul class="space-y-3">
             <li>
-              <a href="#home" class="footer-link text-gray-300 hover:text-white block">الرئيسية</a>
+              <a href="/" class="footer-link text-gray-300 hover:text-white block">الرئيسية</a>
             </li>
             <li>
-              <a href="#services" class="footer-link text-gray-300 hover:text-white block">خدماتنا</a>
+              <a href="/services/" class="footer-link text-gray-300 hover:text-white block">خدماتنا</a>
             </li>
             <li>
-              <a href="#about" class="footer-link text-gray-300 hover:text-white block">من نحن</a>
+              <a href="/about-us/" class="footer-link text-gray-300 hover:text-white block">من نحن</a>
             </li>
             <li>
-              <a href="#pricing" class="footer-link text-gray-300 hover:text-white block">الباقات</a>
+              <a href="/cleaning-companies-prices-jeddah/" class="footer-link text-gray-300 hover:text-white block">الباقات والأسعار</a>
             </li>
             <li>
-              <a href="#contact" class="footer-link text-gray-300 hover:text-white block">اتصل بنا</a>
+              <a href="tel:0542473837" class="footer-link text-gray-300 hover:text-white block">اتصل بنا</a>
             </li>
           </ul>
         </div>
@@ -2398,7 +2368,7 @@
       <!-- القسم السفلي -->
       <div class="flex flex-col md:flex-row justify-between items-center pt-8">
         <div class="text-gray-400 text-center md:text-right mb-4 md:mb-0">
-          <p>© 2024 لمعة كلين - جدة. جميع الحقوق محفوظة.</p>
+          <p>© 2026 لمعة كلين - جدة. جميع الحقوق محفوظة.</p>
         </div>
 
         <div class="flex gap-6 text-sm">
@@ -2416,41 +2386,71 @@
   </div>
 
   <script>
+    const articlesGrid = document.getElementById("articles-grid");
+    const articleCards = Array.from(document.querySelectorAll("#articles-grid .blog-card"));
+    const articleCountEl = document.getElementById("article-count");
+    const emptyStateEl = document.getElementById("empty-articles-state");
+    const searchInput = document.querySelector(".search-box input");
+    const sortSelect = document.getElementById("sort-select");
+    let activeCategory = "all";
+
+    function applyFilters() {
+      const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : "";
+      let visibleCount = 0;
+
+      articleCards.forEach((article) => {
+        const matchesCategory =
+          activeCategory === "all" || article.getAttribute("data-category") === activeCategory;
+        const title = (article.querySelector("h3")?.textContent || "").toLowerCase();
+        const description = (article.querySelector("p")?.textContent || "").toLowerCase();
+        const matchesSearch =
+          !searchTerm || title.includes(searchTerm) || description.includes(searchTerm);
+
+        if (matchesCategory && matchesSearch) {
+          article.style.display = "block";
+          visibleCount++;
+        } else {
+          article.style.display = "none";
+        }
+      });
+
+      if (articleCountEl) {
+        articleCountEl.textContent = `عرض ${visibleCount} من ${articleCards.length} مقال`;
+      }
+      if (emptyStateEl) {
+        emptyStateEl.classList.toggle("hidden", visibleCount > 0);
+      }
+    }
+
     // تصفية المقالات حسب الفئة
     document.querySelectorAll(".category-btn").forEach((button) => {
       button.addEventListener("click", function () {
-        // إزالة النشط من جميع الأزرار
         document.querySelectorAll(".category-btn").forEach((btn) => {
           btn.classList.remove("active");
         });
-
-        // إضافة النشط للزر المحدد
         this.classList.add("active");
-
-        const category = this.getAttribute("data-category");
-        const articles = document.querySelectorAll(
-          "#articles-grid .blog-card",
-        );
-
-        if (category === "all") {
-          articles.forEach((article) => {
-            article.style.display = "block";
-          });
-        } else {
-          articles.forEach((article) => {
-            if (article.getAttribute("data-category") === category) {
-              article.style.display = "block";
-            } else {
-              article.style.display = "none";
-            }
-          });
-        }
+        activeCategory = this.getAttribute("data-category") || "all";
+        applyFilters();
       });
     });
 
+    // البحث في المقالات
+    if (searchInput) {
+      searchInput.addEventListener("input", applyFilters);
+    }
+
+    // ترتيب المقالات
+    if (sortSelect && articlesGrid) {
+      sortSelect.addEventListener("change", function () {
+        const ordered = this.value === "oldest" ? [...articleCards].reverse() : articleCards;
+        ordered.forEach((card) => articlesGrid.appendChild(card));
+      });
+    }
+
+    applyFilters();
+
     // زر العودة للأعلى
     const backToTop = document.getElementById("backToTop");
-
     window.addEventListener("scroll", () => {
       if (window.scrollY > 300) {
         backToTop.classList.add("show");
@@ -2465,48 +2465,6 @@
         behavior: "smooth",
       });
     });
-
-    // بحث بسيط
-    const searchInput = document.querySelector(".search-box input");
-    searchInput.addEventListener("input", function () {
-      const searchTerm = this.value.toLowerCase();
-      const articles = document.querySelectorAll("#articles-grid .blog-card");
-
-      articles.forEach((article) => {
-        const title = article.querySelector("h3").textContent.toLowerCase();
-        const description = article
-          .querySelector("p")
-          .textContent.toLowerCase();
-
-        if (title.includes(searchTerm) || description.includes(searchTerm)) {
-          article.style.display = "block";
-        } else {
-          article.style.display = "none";
-        }
-      });
-    });
-
-    // تفعيل الترقيم
-    document.querySelectorAll(".page-item").forEach((button) => {
-      button.addEventListener("click", function () {
-        document.querySelectorAll(".page-item").forEach((btn) => {
-          btn.classList.remove("active");
-        });
-        this.classList.add("active");
-      });
-    });
-
-    // إعدادات Tailwind إضافية
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: "#2867ed",
-            secondary: "#d68900",
-          },
-        },
-      },
-    };
   </script>
   <script src="/asstes/js/script.js"></script>
 
