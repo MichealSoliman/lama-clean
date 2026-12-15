@@ -12,7 +12,7 @@
     <!-- Blog Index -->
     <url>
         <loc>https://lama-clean.com/blogs/</loc>
-        <lastmod>2026-12-02T11:20:00+00:00</lastmod>
+        <lastmod>2026-12-15T12:00:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
@@ -148,13 +148,13 @@
     </url>
     <url>
         <loc>https://lama-clean.com/blogs/office-cleaning-and-disinfection/</loc>
-        <lastmod>2026-12-02T11:20:00+00:00</lastmod>
+        <lastmod>2026-12-15T12:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.60</priority>
     </url>
     <url>
         <loc>https://lama-clean.com/blogs/cleaning-water-tanks-and-swimming-pools/</loc>
-        <lastmod>2026-09-29T12:00:00+00:00</lastmod>
+        <lastmod>2026-12-15T12:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.60</priority>
     </url>
@@ -178,13 +178,13 @@
     </url>
     <url>
         <loc>https://lama-clean.com/blogs/do-you-need-deep-cleaning/</loc>
-        <lastmod>2026-11-08T12:00:00+00:00</lastmod>
+        <lastmod>2026-12-15T12:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.60</priority>
     </url>
     <url>
         <loc>https://lama-clean.com/blogs/insect-infestation/</loc>
-        <lastmod>2026-12-02T11:20:00+00:00</lastmod>
+        <lastmod>2026-12-15T12:00:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.60</priority>
     </url>
